@@ -8,6 +8,7 @@
 
 ## 문서
 - [[개발 진행 현황]] — Phase별 진행 상황과 상세 기록
+- [[데이터 구조]] — Firestore 컬렉션·관계도·필드 명세
 - 저장소 `docs/`: 탭별 스펙(`specs/`) · iOS 배포(`RELEASE_IOS.md`) · Play 설문(`PLAY_CONSOLE.md`) · 디자인 시스템(`Design.md`)
 - 공개 페이지: [개인정보처리방침](https://diana-yjh.github.io/Jigeum_Yeogi/privacy/) · [지원](https://diana-yjh.github.io/Jigeum_Yeogi/support/) · [계정 삭제](https://diana-yjh.github.io/Jigeum_Yeogi/account-deletion/)
 
